@@ -1,0 +1,12 @@
+{
+  "agents": [
+    {
+      "name": "Daily Hadith Agent",
+      "agent_id": "699bef47001885e703d89f9a",
+      "type": "single",
+      "rag_id": "699bef33e9e49857cb77bc7e",
+      "provider": "google",
+      "model": "gemini-2.5-pro"
+    }
+  ]
+}

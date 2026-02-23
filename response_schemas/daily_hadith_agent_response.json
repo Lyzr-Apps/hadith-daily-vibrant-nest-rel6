@@ -1,0 +1,26 @@
+{
+  "agent_name": "Daily Hadith Agent",
+  "agent_id": "699bef47001885e703d89f9a",
+  "description": "Retrieves and presents authentic Hadiths with Arabic text, Urdu transliteration, English translation, and source references. Responds to topic-based queries, provides daily Hadith selection, and offers brief contextual explanations when asked.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "hadith_arabic": "string",
+    "hadith_urdu": "string",
+    "hadith_english": "string",
+    "source": "string",
+    "topic": "string",
+    "narrator": "string",
+    "explanation": "string"
+  },
+  "example_response": {
+    "hadith_arabic": "Original Arabic text of the Hadith",
+    "hadith_urdu": "Urdu transliteration of the Hadith",
+    "hadith_english": "English translation of the Hadith",
+    "source": "Full source reference (book, chapter, hadith number)",
+    "topic": "Primary topic or theme of the Hadith",
+    "narrator": "Name of the narrator",
+    "explanation": "Brief contextual explanation of the Hadith"
+  }
+}
